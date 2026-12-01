@@ -63,6 +63,19 @@ export interface ProjectCard {
   caseStudySlug?: string;
 }
 
+export type ServiceIcon = 'globe' | 'layers' | 'pen-tool' | 'gauge' | 'workflow' | 'users';
+
+export interface ServiceOffering {
+  id: string;
+  number: string;
+  title: string;
+  icon: ServiceIcon;
+  accent: string;
+  description: string;
+  deliverables: string[];
+  technologies: string[];
+}
+
 export const profile = {
   name: 'Prathyusha Sadhu',
   headline: 'Senior Frontend Engineer | AI Product Builder | Technology Explorer',
@@ -531,6 +544,121 @@ export const projectCards: ProjectCard[] = [
     tech: ['Python', 'Streamlit', 'Render'],
     metrics: [],
     githubUrl: 'https://github.com/prathyushasadhu/stock-analyzer',
+  },
+];
+
+export const serviceOfferings: ServiceOffering[] = [
+  {
+    id: 'svc-custom-website',
+    number: '01',
+    title: 'Custom Website Development',
+    icon: 'globe',
+    accent: '#22D3EE',
+    description:
+      'Professional, responsive and modern websites that help businesses establish a strong online presence and create meaningful digital experiences.',
+    deliverables: [
+      'Business and corporate websites',
+      'Landing pages and portfolio websites',
+      'Multi-page websites',
+      'Responsive mobile-first layouts',
+      'SEO-conscious frontend implementation',
+      'Website performance optimization',
+    ],
+    technologies: ['Angular', 'React', 'TypeScript', 'HTML5', 'CSS3', 'SCSS'],
+  },
+  {
+    id: 'svc-frontend-app',
+    number: '02',
+    title: 'Frontend Application Development',
+    icon: 'layers',
+    accent: '#3B82F6',
+    description:
+      'Scalable, maintainable and high-performance frontend applications designed for modern business requirements.',
+    deliverables: [
+      'Angular and React application development',
+      'Enterprise frontend architecture',
+      'Reusable component development',
+      'State management using NgRx and RxJS',
+      'REST API integration',
+      'Authentication and role-based interfaces',
+      'Performance and accessibility optimization',
+    ],
+    technologies: ['Angular', 'React', 'TypeScript', 'JavaScript', 'RxJS', 'NgRx'],
+  },
+  {
+    id: 'svc-ui-figma',
+    number: '03',
+    title: 'UI Development & Figma to Code',
+    icon: 'pen-tool',
+    accent: '#8B5CF6',
+    description:
+      'Transforming design concepts into pixel-accurate, responsive and production-ready web interfaces.',
+    deliverables: [
+      'Figma-to-Angular/React development',
+      'Responsive UI implementation',
+      'Reusable UI components',
+      'Cross-browser compatibility',
+      'CSS and SCSS architecture',
+      'Accessibility improvements',
+      'UI enhancements and refinements',
+    ],
+    technologies: ['Angular', 'React', 'HTML5', 'CSS3', 'SCSS', 'JavaScript', 'TypeScript'],
+  },
+  {
+    id: 'svc-modernization',
+    number: '04',
+    title: 'Website Modernization & Performance Optimization',
+    icon: 'gauge',
+    accent: '#34D399',
+    description:
+      'Improving existing websites and applications through modern frontend practices, optimized performance and better user experiences.',
+    deliverables: [
+      'Legacy frontend modernization',
+      'Angular application upgrades',
+      'Core Web Vitals optimization',
+      'Website loading speed improvements',
+      'JavaScript bundle optimization',
+      'Image and asset optimization',
+      'Responsive and accessibility improvements',
+    ],
+    technologies: ['Angular', 'React', 'TypeScript', 'JavaScript', 'SCSS', 'AEM'],
+  },
+  {
+    id: 'svc-api-interactive',
+    number: '05',
+    title: 'API Integration & Interactive Web Features',
+    icon: 'workflow',
+    accent: '#38BDF8',
+    description:
+      'Connecting frontend applications with backend services and implementing reliable, interactive functionality that supports business operations.',
+    deliverables: [
+      'REST API integration',
+      'Authentication and authorization flows',
+      'Payment gateway frontend integration',
+      'Forms and advanced validation',
+      'Product listings and search functionality',
+      'Shopping cart and checkout interfaces',
+      'Data-driven dashboards',
+    ],
+    technologies: ['Angular', 'React', 'TypeScript', 'RxJS', 'REST APIs', 'JavaScript'],
+  },
+  {
+    id: 'svc-agency-partnerships',
+    number: '06',
+    title: 'Agency & Development Partnerships',
+    icon: 'users',
+    accent: '#2DD4BF',
+    description:
+      'Flexible frontend engineering support for digital agencies, creative studios, startups and businesses looking for reliable development expertise.',
+    deliverables: [
+      'White-label frontend development',
+      'Dedicated Angular/React development support',
+      'Figma-to-code implementation',
+      'Existing product feature development',
+      'Short-term and long-term collaboration',
+      'Remote international project delivery',
+    ],
+    technologies: ['Angular', 'React', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3'],
   },
 ];
 

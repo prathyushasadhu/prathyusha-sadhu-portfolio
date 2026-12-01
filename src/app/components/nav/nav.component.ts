@@ -12,7 +12,7 @@ interface NavItem {
   label: string;
   href: string;
   id: string;
-  icon: 'home' | 'orbit' | 'journey' | 'ai' | 'skills' | 'contact';
+  icon: 'home' | 'orbit' | 'journey' | 'ai' | 'skills' | 'services' | 'contact';
 }
 
 @Component({
@@ -36,6 +36,7 @@ export class NavComponent {
     { label: 'My Journey', href: '#journey', id: 'journey', icon: 'journey' },
     { label: 'AI Lab', href: '#ai-lab', id: 'ai-lab', icon: 'ai' },
     { label: 'Skills', href: '#skills', id: 'skills', icon: 'skills' },
+    { label: 'Services', href: '#services', id: 'services', icon: 'services' },
     { label: 'Contact', href: '#contact', id: 'contact', icon: 'contact' },
   ];
 

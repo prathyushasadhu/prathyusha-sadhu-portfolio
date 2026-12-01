@@ -16,6 +16,7 @@ import { HeroComponent } from '../../components/hero/hero.component';
 import { ProjectCardComponent } from '../../components/project-card/project-card.component';
 import { CareerJourneyComponent } from '../../components/career-journey/career-journey.component';
 import { ArchExplorerComponent } from '../../components/arch-explorer/arch-explorer.component';
+import { ServicesComponent } from '../../components/services/services.component';
 import { ContactComponent } from '../../components/contact/contact.component';
 import { projectCards, ProjectCard, profile, skills, caseStudies } from '../../core/portfolio.data';
 
@@ -30,6 +31,7 @@ type FilterType = 'all' | 'engineering' | 'ai' | 'product';
     ProjectCardComponent,
     CareerJourneyComponent,
     ArchExplorerComponent,
+    ServicesComponent,
     ContactComponent,
   ],
   templateUrl: './home.component.html',
@@ -78,6 +80,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
         'journey',
         'ai-lab',
         'skills',
+        'services',
         'contact',
       ]);
       this.initSpotlight();

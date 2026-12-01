@@ -19,7 +19,7 @@ export class ActiveSectionService implements OnDestroy {
 
   readonly activeSectionId = signal<string>('home');
 
-  init(sectionIds: string[] = ['home', 'project-orbit', 'journey', 'ai-lab', 'skills', 'contact']): void {
+  init(sectionIds: string[] = ['home', 'project-orbit', 'journey', 'ai-lab', 'skills', 'services', 'contact']): void {
     if (!isPlatformBrowser(this.platformId) || typeof window === 'undefined') {
       return;
     }

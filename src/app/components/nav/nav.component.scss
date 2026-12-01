@@ -72,6 +72,7 @@ nav {
   border: 1px solid transparent;
   transition: all 0.2s ease;
   min-height: 36px;
+  white-space: nowrap;
 
   .nav-icon {
     display: none;
@@ -136,6 +137,17 @@ nav {
   padding: 8px;
   min-width: 44px;
   min-height: 44px;
+}
+
+@media (max-width: 1080px) and (min-width: 901px) {
+  .links {
+    gap: 2px;
+  }
+
+  .nav-link {
+    padding: 6px 9px;
+    font-size: 0.8rem;
+  }
 }
 
 @media (max-width: 900px) {

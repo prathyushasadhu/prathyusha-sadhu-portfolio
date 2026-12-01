@@ -1,0 +1,139 @@
+<section id="services" class="services-section" aria-labelledby="services-title">
+  <div class="section-head services-head">
+    <div class="mono">Services &amp; Capabilities</div>
+    <h2 id="services-title">
+      <span class="heading-mask">
+        <span class="masked-heading-text">My Expertise &amp; Services</span>
+      </span>
+    </h2>
+    <p class="services-subtitle">
+      Combining 9+ years of frontend engineering expertise with modern technologies to build scalable applications, seamless digital experiences and high-performance websites.
+    </p>
+    <p class="services-intro">
+      From building modern business websites to engineering enterprise-grade applications, I help businesses, startups and digital agencies turn ideas into reliable, high-performing digital solutions.
+    </p>
+  </div>
+
+  <!-- Six Service Cards Grid -->
+  <div class="services-grid">
+    @for (svc of services; track svc.id) {
+      <article
+        [id]="svc.id"
+        class="service-card card-glare"
+        [style.--svc-accent]="svc.accent"
+        (mousemove)="onCardMouseMove($event)"
+        (mouseleave)="onCardMouseLeave($event)"
+      >
+        <header class="service-card-head">
+          <div class="service-icon-box" aria-hidden="true">
+            @switch (svc.icon) {
+              @case ('globe') {
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                  <path d="M2 12h20"/>
+                </svg>
+              }
+              @case ('layers') {
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/>
+                  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/>
+                  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/>
+                </svg>
+              }
+              @case ('pen-tool') {
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/>
+                  <path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/>
+                  <path d="m2.3 2.3 7.286 7.286"/>
+                  <circle cx="11" cy="11" r="2"/>
+                </svg>
+              }
+              @case ('gauge') {
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 14 4-4"/>
+                  <path d="M3.34 19a10 10 0 1 1 17.32 0"/>
+                </svg>
+              }
+              @case ('workflow') {
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="8" height="8" x="3" y="3" rx="2"/>
+                  <path d="M7 11v4a2 2 0 0 0 2 2h4"/>
+                  <rect width="8" height="8" x="13" y="13" rx="2"/>
+                </svg>
+              }
+              @case ('users') {
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              }
+            }
+          </div>
+          <span class="service-number">SERVICE {{ svc.number }}</span>
+        </header>
+
+        <h3 class="service-title">{{ svc.title }}</h3>
+
+        <p class="service-desc">{{ svc.description }}</p>
+
+        <div class="deliverables-block">
+          <div class="deliverables-label">What I deliver</div>
+          <ul class="deliverables-list">
+            @for (item of svc.deliverables; track item) {
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"/>
+                </svg>
+                <span>{{ item }}</span>
+              </li>
+            }
+          </ul>
+        </div>
+
+        <footer class="service-card-footer">
+          <div class="service-tech-tags" aria-label="Technologies">
+            @for (tech of svc.technologies; track tech) {
+              <span class="tech-tag">{{ tech }}</span>
+            }
+          </div>
+        </footer>
+      </article>
+    }
+  </div>
+
+  <!-- Distinct Consultation CTA Block -->
+  <aside class="services-cta-banner" aria-labelledby="services-cta-heading">
+    <div class="cta-copy">
+      <div class="mono cta-eyebrow">Collaborate</div>
+      <h3 id="services-cta-heading" class="cta-heading">Have a Project in Mind?</h3>
+      <p class="cta-desc">
+        Whether you're looking to build a new website, develop a scalable application, improve an existing product or partner with an experienced frontend developer, let's make it happen.
+      </p>
+    </div>
+
+    <div class="cta-actions">
+      <a
+        href="#contact"
+        class="btn btn-solid-cyan cta-primary-btn"
+        (click)="onCtaNavigate('contact')"
+      >
+        <span>Discuss Your Project</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/>
+          <path d="m12 5 7 7-7 7"/>
+        </svg>
+      </a>
+
+      <a
+        href="#project-orbit"
+        class="btn btn-outline-cyan cta-secondary-btn"
+        (click)="onCtaNavigate('project-orbit')"
+      >
+        <span>Explore My Work</span>
+      </a>
+    </div>
+  </aside>
+</section>

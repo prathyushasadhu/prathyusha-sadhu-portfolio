@@ -52,7 +52,8 @@ export class CommandPaletteComponent implements OnChanges {
     { id: 'nav-eng', title: 'Engineering Lab', category: 'Navigation', target: '#eng', hint: 'Enterprise case studies' },
     { id: 'nav-ai', title: 'AI Lab', category: 'Navigation', target: '#ai', hint: 'Voice & agentic AI' },
     { id: 'nav-product', title: 'Product Studio', category: 'Navigation', target: '#product', hint: 'Prototypes & products' },
-    { id: 'nav-resume', title: 'Career & Resume', category: 'Navigation', target: '#resume', hint: 'Experience & credentials' },
+    { id: 'nav-resume', title: 'Career & Resume', category: 'Navigation', target: '#journey', hint: 'Experience & credentials' },
+    { id: 'nav-services', title: 'My Expertise & Services', category: 'Navigation', target: '#services', hint: 'Frontend engineering services' },
     { id: 'nav-contact', title: 'Contact Me', category: 'Navigation', target: '#contact', hint: 'Email & LinkedIn' },
 
     // Case Studies

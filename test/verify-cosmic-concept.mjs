@@ -41,7 +41,7 @@ async function runVerification() {
     console.log('  PASS: meta theme-color is #050A1A');
   }
 
-  // 2. NAVIGATION AND SECTION IDS (Strictly 6 items, No "Beyond Code")
+  // 2. NAVIGATION AND SECTION IDS (7 items including Services, No "Beyond Code")
   console.log('\n[CHECK 2] Navigation & Section IDs (No Beyond Code)...');
   const expectedNav = [
     { label: 'Home', id: 'home' },
@@ -49,6 +49,7 @@ async function runVerification() {
     { label: 'My Journey', id: 'journey' },
     { label: 'AI Lab', id: 'ai-lab' },
     { label: 'Skills', id: 'skills' },
+    { label: 'Services', id: 'services' },
     { label: 'Contact', id: 'contact' },
   ];
 
@@ -62,11 +63,11 @@ async function runVerification() {
   });
 
   console.log(`  Found ${navCheck.length} nav links:`, navCheck.map((n) => n.label));
-  if (navCheck.length !== 6) {
-    console.error(`  FAIL: Expected exactly 6 nav links, found ${navCheck.length}`);
+  if (navCheck.length !== 7) {
+    console.error(`  FAIL: Expected 7 nav links, found ${navCheck.length}`);
     failures++;
   } else {
-    console.log('  PASS: Exactly 6 nav links rendered.');
+    console.log('  PASS: Exactly 7 nav links rendered.');
   }
 
   expectedNav.forEach((exp, idx) => {
